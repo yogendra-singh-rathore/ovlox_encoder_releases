@@ -1,12 +1,16 @@
 {
-    "version":  "2.4.2",
-    "releaseDate":  "2026-07-19",
-    "url":  "https://github.com/yogendra-singh-rathore/ovlox_encoder_releases/releases/download/v2.4.2/OvloxEncoderService-Setup-2.4.2.exe",
-    "sha256":  "089cd34513237fe887ea8b6cb7698aa1a086d1b24c72bc7e9240650fe97bdcbf",
-    "sizeBytes":  62671906,
+    "version":  "2.5.1",
+    "releaseDate":  "2026-11-22",
+    "url":  "https://github.com/yogendra-singh-rathore/ovlox_encoder_releases/releases/download/v2.5.1/OvloxEncoderService-Setup-2.5.1.exe",
+    "sha256":  "e0b589471e66a78f420f047056ab9a649e8742f3d1956559c568d64ac0d4053f",
+    "sizeBytes":  64522024,
     "mandatory":  false,
     "minVersion":  "0.0.0",
     "notes":  [
-                  "Security hardening: the auto-updater now cryptographically verifies each update before installing it."
+                  "Card reader USB driver and C++ runtime now included - no need to install TTHotel first.",
+                  "New tray option: Repair card reader driver.",
+                  "New tray option: Run diagnostics \u0026 save report - creates a zip on the Desktop to send to support.",
+                  "Diagnostics now test whether the card reader actually answers, and name the device on each COM port.",
+                  "A wrong hotel key is now clearly logged as HOTEL KEY MISMATCH."
               ]
 }
